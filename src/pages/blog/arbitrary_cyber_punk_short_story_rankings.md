@@ -69,7 +69,6 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 
 
 ## 3. *Category*: Culture
-*In Progress*
 1. [Études by Lavanya Lakshminarayan](https://www.isfdb.org/cgi-bin/title.cgi?2859679)
 2. [Alligator Heap by E.J.Swift](https://www.isfdb.org/cgi-bin/title.cgi?3295935)
 3. [Gray Noise by Pepe Rojo](https://en.peperojox.xyz/ruido-gris)
@@ -81,10 +80,11 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 9. [Glitterati by Oliver Langmead](https://www.isfdb.org/cgi-bin/title.cgi?2254036)
 10. [Dogfight by William Gibson and Michael Swanwick](https://en.wikipedia.org/wiki/Dogfight_(short_story))
 11. [Electric Tea by Marie Vibbert](https://www.isfdb.org/cgi-bin/title.cgi?2637192)
-12. [Act of Providence by Erica Satifka](https://www.isfdb.org/cgi-bin/title.cgi?3128062)
-13. [SQPR by Kim Newman](https://www.isfdb.org/cgi-bin/title.cgi?46865)
-14. [Exopunk's Not Dead by Corey J. White](https://www.isfdb.org/cgi-bin/title.cgi?2637187)
-15. [Glass Reptile Breakout by Russell Blackford](https://www.isfdb.org/cgi-bin/title.cgi?65675)
+12. [Feral Arcade CHildren of the American Northeast by Sam J. Miller](https://southwestreview.com/volume-106-number-3/feral-arcade-children-of-the-american-northeast/)
+13. [Act of Providence by Erica Satifka](https://www.isfdb.org/cgi-bin/title.cgi?3128062)
+14. [SQPR by Kim Newman](https://www.isfdb.org/cgi-bin/title.cgi?46865)
+15. [Exopunk's Not Dead by Corey J. White](https://www.isfdb.org/cgi-bin/title.cgi?2637187)
+16. [Glass Reptile Breakout by Russell Blackford](https://www.isfdb.org/cgi-bin/title.cgi?65675)
 16. [Younis in the Belly of the Whale by Yasser Abdellatif](https://www.isfdb.org/cgi-bin/title.cgi?3298570)
 17. [A Short Course in Art Appreciation by Paul Di Filippo](https://www.isfdb.org/cgi-bin/title.cgi?49251)
 18. [The White Mask by Zedeck Siew](https://www.isfdb.org/cgi-bin/title.cgi?1870467)
@@ -95,6 +95,9 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 23. [Rain, Streaming by Omar Robert Hamilton](https://www.isfdb.org/cgi-bin/title.cgi?3295936)
 
 ## 4. *Category*: Challenge
+*In Progress*
+1. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
+
 ## 5. *Category*: Post Cyberpunk
 
 # Overall Favourite
