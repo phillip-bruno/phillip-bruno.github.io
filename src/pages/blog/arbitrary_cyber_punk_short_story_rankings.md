@@ -97,6 +97,8 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 ## 4. *Category*: Challenge
 *In Progress*
 1. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
+2. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
+3. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
 
 ## 5. *Category*: Post Cyberpunk
 
