@@ -99,6 +99,7 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 1. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
 2. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
 3. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
+4. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
 
 ## 5. *Category*: Post Cyberpunk
 
