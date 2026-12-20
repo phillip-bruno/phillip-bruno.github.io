@@ -74,7 +74,7 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 3. [Gray Noise by Pepe Rojo](https://en.peperojox.xyz/ruido-gris)
 4. [With the Original Cast by Nancy Cress](https://nancykress.com/bibliography/)
 5. [[Learning About] Machine Sex by Candas Jane Dorsey](https://www.isfdb.org/cgi-bin/title.cgi?642285)
-6. [Apocalypse Playlist by Beth Cato]()
+6. [Apocalypse Playlist by Beth Cato](https://www.nature.com/articles/d41586-020-02836-x)
 7. [Synch Me, Kiss Me, Drop by Suzanne Church](https://clarkesworldmagazine.com/church_05_12/)
 8. [Degrees of Beauty by Cassandra Khaw](https://develop.vice.com/en/article/degrees-of-beauty/)
 9. [Glitterati by Oliver Langmead](https://www.isfdb.org/cgi-bin/title.cgi?2254036)
@@ -98,10 +98,13 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 *In Progress*
 1. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
 2. [The Gene Drain by Lewis Shiner](https://fictionliberationfront.net/genedrain.html)
-3. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
-4. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
-5. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
-6. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
+3. [Wonderama by BEF (Bernardo Fernández)](https://www.isfdb.org/cgi-bin/title.cgi?3297582)
+4. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
+5. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
+6. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
+7. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
+8. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
+9. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
 
 ## 5. *Category*: Post Cyberpunk
 
