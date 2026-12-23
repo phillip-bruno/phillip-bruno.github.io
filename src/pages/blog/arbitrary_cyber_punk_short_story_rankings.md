@@ -12,6 +12,8 @@ The book itself has a good introduction, which has the editors POV on what defin
 
 Anyway, I'll be periodically updating this blog post with my rankings of stories, following Shurin's story categorization in the book. Once I'm done I'll try to pick an overall 'winner' and justify myself with whatever subjective reasoning I have at the time. Note that in general I'm evaluation based on a very loose set of criteria, such as uniqueness at time of writing, coherence and just a general gut feeling I have.
 
+*Quick note, I'll try to publish links to the story directly, if the author has something officially published via a web magazine or blog. Otherwise, I'll link straight to the story on Wikipedia or the Internet Speculative Fiction Database (ISFDB).*
+
 #
 ## 1. *Category*: Self
 
@@ -96,15 +98,20 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 
 ## 4. *Category*: Challenge
 *In Progress*
-1. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
-2. [The Gene Drain by Lewis Shiner](https://fictionliberationfront.net/genedrain.html)
-3. [Wonderama by BEF (Bernardo Fernández)](https://www.isfdb.org/cgi-bin/title.cgi?3297582)
-4. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
-5. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
-6. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
-7. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
-8. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
-9. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
+1. [Violation of the Truenet Security Act by Taiyo Fujii](https://www.lightspeedmagazine.com/fiction/violation-of-the-truenet-security-act/)
+2. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
+3. [The Gene Drain by Lewis Shiner](https://fictionliberationfront.net/genedrain.html)
+4. [Wonderama by BEF (Bernardo Fernández)](https://www.isfdb.org/cgi-bin/title.cgi?3297582)
+5. [Twelve Minutes to Vinh Quang by T. R. Napper](https://www.isfdb.org/cgi-bin/title.cgi?2133705)
+6. [The Last American by John Kessel](https://scifiwise.com/the-last-american-john-kessel-science-fiction/)
+7. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
+8. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
+9. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
+10. [Spider's Nest by Myra Çakan](https://infinitematrix.net/stories/shorts/spiders_nest.html)
+11. [Earth Hour by Ken Macleod](https://reactormag.com/earth-hour/)
+12. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
+13. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
+14. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
 
 ## 5. *Category*: Post Cyberpunk
 
