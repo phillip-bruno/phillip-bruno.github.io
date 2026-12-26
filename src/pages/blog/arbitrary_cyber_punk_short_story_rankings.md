@@ -99,19 +99,24 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 ## 4. *Category*: Challenge
 *In Progress*
 1. [Violation of the Truenet Security Act by Taiyo Fujii](https://www.lightspeedmagazine.com/fiction/violation-of-the-truenet-security-act/)
-2. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
-3. [The Gene Drain by Lewis Shiner](https://fictionliberationfront.net/genedrain.html)
-4. [Wonderama by BEF (Bernardo Fernández)](https://www.isfdb.org/cgi-bin/title.cgi?3297582)
-5. [Twelve Minutes to Vinh Quang by T. R. Napper](https://www.isfdb.org/cgi-bin/title.cgi?2133705)
-6. [The Last American by John Kessel](https://scifiwise.com/the-last-american-john-kessel-science-fiction/)
-7. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
-8. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
-9. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
-10. [Spider's Nest by Myra Çakan](https://infinitematrix.net/stories/shorts/spiders_nest.html)
-11. [Earth Hour by Ken Macleod](https://reactormag.com/earth-hour/)
-12. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
-13. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
-14. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
+2. [CRISPR Than You by Ganzeer](https://ganzeer.com/CRISPR-Than-You)
+3. [We Can Remember It for You Wholesale by Philip K. Dick](https://en.wikipedia.org/wiki/We_Can_Remember_It_for_You_Wholesale)
+4. [Juicy Ghost by Rudy Rucker](https://www.isfdb.org/cgi-bin/title.cgi?2708982)*: Note not to be confused with author's full fleshed out version of this story 'Juicy Ghost**s**'*
+5. [The Gene Drain by Lewis Shiner](https://fictionliberationfront.net/genedrain.html)
+6. [Wonderama by BEF (Bernardo Fernández)](https://www.isfdb.org/cgi-bin/title.cgi?3297582)
+7. [Twelve Minutes to Vinh Quang by T. R. Napper](https://www.isfdb.org/cgi-bin/title.cgi?2133705)
+8. [FALLENANGEL.DLL by Brandon O'Brien](https://galli-books.co.uk/2018/12/03/fallenangel-dll-by-brandon-obrien/)
+9. [The Last American by John Kessel](https://scifiwise.com/the-last-american-john-kessel-science-fiction/)
+10. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
+11. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
+12. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
+13. [Spider's Nest by Myra Çakan](https://infinitematrix.net/stories/shorts/spiders_nest.html)
+14. [Earth Hour by Ken Macleod](https://reactormag.com/earth-hour/)
+15. [Operation Daniel by Khalid Kaki](https://www.isfdb.org/cgi-bin/title.cgi?2128216)
+16. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
+17. [Wi-Fi Dreams by Fabio Fernandes](https://www.isfdb.org/cgi-bin/title.cgi?3297198)
+18. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
+19. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
 
 ## 5. *Category*: Post Cyberpunk
 
