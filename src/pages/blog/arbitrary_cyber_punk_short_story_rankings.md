@@ -109,14 +109,15 @@ Anyway, I'll be periodically updating this blog post with my rankings of stories
 9. [The Last American by John Kessel](https://scifiwise.com/the-last-american-john-kessel-science-fiction/)
 10. [Deep Eddy by Bruce Sterling](https://www.isfdb.org/cgi-bin/title.cgi?41492)
 11. [COMP.BASILISK.FAQ by David Langford](https://ansible.uk/writing/c-b-faq.html)
-12. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
-13. [Spider's Nest by Myra Çakan](https://infinitematrix.net/stories/shorts/spiders_nest.html)
-14. [Earth Hour by Ken Macleod](https://reactormag.com/earth-hour/)
-15. [Operation Daniel by Khalid Kaki](https://www.isfdb.org/cgi-bin/title.cgi?2128216)
-16. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
-17. [Wi-Fi Dreams by Fabio Fernandes](https://www.isfdb.org/cgi-bin/title.cgi?3297198)
-18. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
-19. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
+12. [ABOUKELA52 by Wole Talabi](https://omenana.com/2019/10/27/abeokuta52-wole-talabi/)
+13. [Computer Friendly by Eileen Gunn](https://www.isfdb.org/cgi-bin/title.cgi?41534)
+14. [Spider's Nest by Myra Çakan](https://infinitematrix.net/stories/shorts/spiders_nest.html)
+15. [Earth Hour by Ken Macleod](https://reactormag.com/earth-hour/)
+16. [Operation Daniel by Khalid Kaki](https://www.isfdb.org/cgi-bin/title.cgi?2128216)
+17. [Speed by Misha](https://www.isfdb.org/cgi-bin/title.cgi?2089933)
+18. [Wi-Fi Dreams by Fabio Fernandes](https://www.isfdb.org/cgi-bin/title.cgi?3297198)
+19. [The Yuletide Cyberpunk Yarn, or Christmas_Eve-117.DIR by Victor Pelevin](https://www.isfdb.org/cgi-bin/title.cgi?3297581)
+20. [I Was a Teenage Genetic Engineer by Nisi Shawl](https://fifthestate.anarchistlibraries.net/library/406-spring-2020-nisi-shawl)
 
 ## 5. *Category*: Post Cyberpunk
 
